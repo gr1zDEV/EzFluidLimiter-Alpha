@@ -1,0 +1,33 @@
+# EZFluidLimiter configuration
+#
+# Edge-case notes:
+# - Distance checks are based on Levelled fluid data (0-7 lateral flow levels).
+# - Vertical/falling flow can still travel downward naturally before spreading,
+#   because Minecraft marks falling fluid with high level bits.
+# - Terrain shape and block updates can change exact spread patterns, but limiter
+#   remains lightweight by avoiding expensive source searches.
+
+lava:
+  enabled: true
+  max-distance: 3
+
+water:
+  enabled: true
+  max-distance: 5
+
+ignored-worlds:
+  - world_nether
+
+active-worlds:
+  - world
+  - survival
+
+worldguard:
+  enabled: true
+  mode: WHITELIST
+  regions:
+    - spawn
+    - market
+
+debug:
+  enabled: false
