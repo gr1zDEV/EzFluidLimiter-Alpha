@@ -1,0 +1,24 @@
+name: EZFluidLimiter
+version: 1.0
+main: me.ezinnovations.ezfluidlimiter.EZFluidLimiter
+api-version: '1.13'
+author: EzInnovations
+softdepend: [WorldGuard]
+
+commands:
+  ezfluidlimiter:
+    description: Main plugin command
+    usage: /<command> reload
+
+permissions:
+  ezfluidlimiter.admin:
+    description: Allows reloading EZFluidLimiter configuration
+    default: op
+
+  ezfluidlimiter.bypass.lava:
+    description: Allows placed lava sources to bypass EZFluidLimiter
+    default: op
+
+  ezfluidlimiter.bypass.water:
+    description: Allows placed water sources to bypass EZFluidLimiter
+    default: op
